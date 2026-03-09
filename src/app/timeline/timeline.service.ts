@@ -9,15 +9,9 @@ export const timelineService = {
 		const limit = query.limit ?? 20
 		const followingIds = await followsRepository.findFollowingIds(userId)
 
-		if (followingIds.length === 0) {
-			return { posts: [], nextCursor: null, hasMore: false }
-		}
+		const authorIds = [...new Set([userId, ...followingIds])]
 
-		const posts = await timelineRepository.findTimeline(
-			followingIds,
-			limit,
-			query.cursor,
-		)
+		const posts = await timelineRepository.findTimeline(authorIds, limit, query.cursor)
 		return timelineDTOMapper(posts, limit)
 	},
 }
