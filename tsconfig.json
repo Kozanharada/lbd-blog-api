@@ -1,0 +1,30 @@
+{
+	"compilerOptions": {
+		/* Language and Environment */
+		"target": "ES2022" /* Set the JavaScript language version for emitted JavaScript and include compatible library declarations. */,
+		"lib": ["ES2022"],
+		/* Modules */
+		"module": "esnext" /* Specify what module code is generated. */,
+		"moduleResolution": "bundler" /* Specify module resolution strategy: 'node' or 'classic'. */,
+		"rootDir": "./src" /* Specify the root folder for source files. */,
+		"outDir": "./dist" /* Specify an output folder for all emitted files. */,
+		"esModuleInterop": true /* Emit additional JavaScript to ease support for importing CommonJS modules. This enables 'allowSyntheticDefaultImports' for type compatibility. */,
+		"forceConsistentCasingInFileNames": true /* Ensure that casing is correct in imports. */,
+		"allowSyntheticDefaultImports": true,
+		"strict": true /* Enable all strict type-checking options. */,
+		"skipLibCheck": true /* Skip type checking all .d.ts files. */,
+		"incremental": true /* Enable incremental compilation by reading/writing information from prior compilations to a file on disk. */,
+		"tsBuildInfoFile": "./dist/.tsbuildinfo" /* Specify the folder for .tsbuildinfo file. */,
+		"allowImportingTsExtensions": false,
+		"verbatimModuleSyntax": false,
+		"resolveJsonModule": true,
+		"sourceMap": true,
+		"noImplicitAny": false,
+		"declaration": true,
+		"removeComments": true,
+		"strictBindCallApply": false,
+		"noFallthroughCasesInSwitch": false
+	},
+	"include": ["src/**/*"],
+	"exclude": ["node_modules", "dist"]
+}
